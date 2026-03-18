@@ -1,0 +1,755 @@
+@media (max-width: 1200px) {
+    .header__card-2 {
+        max-width: 435px;
+        padding: 43px;
+    }
+    .services__title {
+        font-size: 33px;
+        max-width: 497px;
+    }
+
+    .services__txt {
+        max-width: 493px;
+        font-size: 18px;
+        line-height: 25px;
+        margin-bottom: 25px;
+    }
+
+    .services__content {
+        justify-content: center;
+    }
+
+    .services__cards {
+        display: unset;
+        column-gap: 25px;
+    }
+
+    .services__card {
+        padding-bottom: 25px;
+    }
+
+    .services__desc {
+        text-align: center;
+    }
+
+    .ourServices__content {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .ourServices__cards {
+        max-width: 397px;
+    }
+
+    .ourServices__cards:nth-child(3) {
+        display: flex;
+        max-width: 794px;
+    }
+
+}
+@media (max-width: 1142px) {
+    .prices__card-1 img {
+        width: 42vw;
+    }
+    .danger {
+        font-size: 1.5vw;
+    }
+    .curriculum__modul-link {
+        font-size: 1.5vw;
+    }
+}
+@media (max-width: 1056px) {
+    .wrapper__image img {
+        width: 440px;
+    }
+    .prices__card-price {
+        font-size: 30px;
+        padding-bottom: 5px;
+        letter-spacing: 0.03em;
+    }
+    .prices__card-total {
+        font-size: 32px;
+        padding-bottom: 11px;
+    }
+    .prices__card-month {
+        column-gap: 37px;
+        font-size: 26px;
+    }
+}
+@media (max-width: 992px) {
+    .toggle {
+        position: relative;
+        width: 40px;
+        height: 40px;
+        background-color: var(--blue);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    
+    .toggle span {
+        position: absolute;
+        width: 28px;
+        height: 2px;
+        border-radius: 4px;
+        background-color: var(--white);
+        transition: 300ms;
+    }
+    
+    .toggle span:nth-child(1) {
+        transform: translateY(-10px);
+        width: 20px;
+        left: 6px;
+    }
+    
+    .toggle.active span:nth-child(3) {
+        transform: translateX(40px);
+        transition-delay: 0.125s;
+    }
+    
+    .toggle.active span:nth-child(1) {
+        width: 28px;
+        transform: translateY(0) rotate(45deg);
+    }
+    
+    .toggle.active span:nth-child(2) {
+        width: 28px;
+        transform: translateY(0) rotate(315deg);
+        transition-delay: 0.25s;
+    }
+    
+    .toggle span:nth-child(2) {
+        transform: translateY(10px);
+        width: 10px;
+        left: 6px;
+    }
+
+    .header__list {
+        display: block;
+        position: fixed;
+        width: 250px;
+        height: 100%;
+        right: -100%;
+        top: 0;
+        background: var(--white);
+        padding: 10px 20px;
+        box-shadow: -9px 0px 11px 2px #1e6bdd91;
+        transition: 500ms;
+        transition-delay: 0.125s;
+    }
+    .header__list.active {
+        right: 0;
+    }
+
+    .header__item {
+        display: block;
+    }
+
+    .header__item-2 {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .header__link {
+        display: block;
+        padding-bottom: 10px;
+    }
+    .header__logo-2 {
+        display: block;
+    }
+
+    .header__card-title {
+        font-size: 36px;
+    }
+    .header__cards {
+        column-gap: 20px;
+    }
+    .header__card-txt {
+        margin-bottom: 26px;
+        -webkit-line-clamp: 2;
+    }
+    .header__card-txt:active {
+        -webkit-line-clamp: unset;
+    }
+    .header__card-2 {
+        max-width: 350px;
+        padding: 32px;
+    }
+    .header__content .container {
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .header__desc {
+        padding-bottom: 30px;
+    }
+
+    .header__title {
+        max-width: 720px;
+        font-size: 45px;
+    }
+
+    .header__txt {
+        max-width: 720px;
+        font-size: 20px;
+    }
+
+    .services__card-1 {
+        max-width: 291px;
+    }
+
+    .services__card {
+        flex-direction: unset;
+    }
+
+    .about__image img {
+        width: 40vw;
+    }
+
+    .about__title {
+        font-size: 34px;
+    }
+
+    .about__txt {
+        font-size: 19px;
+    }
+
+    .about__card-footer {
+        column-gap: 35px;
+    }
+    .wrapper .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .wrapper__image img {
+        width: 524px;
+    }
+    .result__image img {
+        width: 40vw;
+    }
+    .result__desc-title {
+        font-size: 38px;
+        line-height: 43px;
+        padding-bottom: 17px;
+    }
+    .result__desc-num {
+        font-size: 44px;
+    }
+    .result__desc-bottom {
+        column-gap: 58px;
+    }
+    .rezyume__card-middle {
+        display: flex;
+        column-gap: 26px;
+        padding-top: 31px;
+    }
+    .rezyume__user-name {
+        font-size: 30px;
+    }
+    .rezyume__card-bottom > div a {
+        font-size: 18px;
+    }
+    .rezyume__card-text {
+        font-size: 23px;
+    }
+    .rezyume__card-txt {
+        font-size: 19px;
+    }
+    .rezyume__users {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+    }
+    .rezyume__card-middle {
+        row-gap: 15px;
+        text-align: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .certificate__image img {
+        width: 42vw;
+    }
+    .certificate__text {
+        font-size: 36px;
+        line-height: 48px;
+        margin-bottom: 7px;
+    }
+    .future__cards {
+        overflow-x: auto;
+        padding-bottom: 20px;
+    }
+    .future__card {
+        flex-shrink: 0;
+    }
+    .video__content {
+        align-items: stretch;
+    }
+    .video__image img {
+        width: 50vw;
+    }
+    .video__title {
+        font-size: 32px;
+        margin-bottom: 7px;
+    }
+    .prices__btn-1, .prices__btn-2 {
+        font-size: 18px;
+    }
+    .prices__card {
+        height: 317px;
+        max-width: 241px;
+    }
+    .prices__card-price {
+        font-size: 29px;
+        padding-bottom: 5px;
+    }
+    .prices__card-total {
+        font-size: 27px;
+        padding-bottom: 8px;
+    }
+    .prices__card-month {
+        column-gap: 38px;
+        font-size: 19px;
+        padding-bottom: 5px;
+    }
+    .prices__card-permonth {
+        font-size: 27px;
+    }
+    .prices__card-1 img {
+        width: 42vw;
+    }
+
+}
+@media (max-width: 890px) {
+    .salary__content {
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        row-gap: 15px;
+    }
+    .header__card-txt {
+        -webkit-line-clamp: 2;
+    }
+    .header__cards {
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        row-gap: 25px;
+        padding-bottom: 22px;
+    }
+    .header__card-2 {
+        max-width: 450px;
+    }
+    .box__content {
+        row-gap: 25px;
+    }
+    .box__cards {
+        align-items: center;
+        flex-direction: column;
+        row-gap: 25px;
+    }
+    .box__card img {
+        width: 75vw;
+    }
+    .prices__card-1 img {
+        width: 33vw;
+    }
+    .result__content {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        row-gap: 25px;
+    }
+    .result__desc {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .result__desc-title {
+        text-align: center;
+    }
+    .result__image img {
+        width: 60vw;
+    }
+    
+    .certificate__content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .certificate__image img {
+        width: 67vw;
+    }
+    .video__content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+    }
+    .video__about {
+        text-align: center;
+    }
+    .video__btns {
+        display: block;
+    }
+    .video__image img {
+        width: 100vw;
+    }
+    
+    
+}
+@media (max-width: 818px) {
+    .ourServices__cards:nth-child(3) {
+        display: unset;
+        max-width: 397px;
+    }
+    .prices__card {
+        max-width: 200px;
+    }
+    .prices__btn-1, .prices__btn-2 {
+        font-size: 18px;
+        padding: 0px 9px;
+    }
+}
+
+@media (max-width: 768px) {
+    .curriculum__moduls {
+        display: block;
+    }
+    
+    .curriculum__modul {
+        max-width: 100%;
+        width: 100%;
+        height: 7vw;
+        border-radius: 5px;
+        padding: 7px 8px;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+    .curriculum__modul.active {
+        height: 100%;
+        transition: 500ms;
+    }
+    .curriculum__modul-txt i {
+        transition: 500ms;
+    }
+    .curriculum__modul.active .curriculum__modul-txt i {
+        transform: rotate(180deg);
+    }
+    .curriculum__modul-txt {
+        text-align: left;
+        font-size: 4vw;
+        font-family: 'Pro-SemiBold';
+        padding-bottom: 11px;
+        color: var(--text-3);
+    }
+    .curriculum__modul:nth-child(1) {
+        background: #A5C4F1;
+    }
+    .curriculum__modul:nth-child(2) {
+        background: #8EB5EE;
+    }
+    .curriculum__modul:nth-child(3) {
+        background: #78A6EB;
+    }
+    .curriculum__modul:nth-child(4) {
+        background: #6197E7;
+    }
+    .curriculum__modul:nth-child(5) {
+        background: #4B89E4;
+    }
+    .curriculum__modul:nth-child(6) {
+        background: #347AE0;
+    }
+    .curriculum__modul:nth-child(7) {
+        background: #2973DF;
+    }
+    .modul-1, 
+    .modul-2, 
+    .modul-3, 
+    .modul-4, 
+    .modul-5, 
+    .modul-6, 
+    .modul-7 {
+        max-width: 100%;
+        width: 100%;
+        height: unset;
+        padding: unset;
+        background: unset;
+        color: var(--white);
+    }
+    .danger {
+        font-size: 16px;
+        color: var(--white);
+        font-weight: 400;
+    }
+    .curriculum__modul-link {
+        font-size: 3vw;
+    }
+    .curriculum__modul-txt {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .curriculum__modul-txt i {
+        display: block;
+    }
+
+    .rezyume__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 22px;
+    }
+    .rezyume__users {
+        flex-direction: row;
+    }
+    .rezyume__card-middle {
+        text-align: start;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .call {
+        display: block;
+        padding-bottom: 10px;
+    }
+
+    .registr {
+        width: 100%;
+        text-align: center;
+    }
+
+    .header__item-2 select {
+        padding-top: 10px;
+    }
+    .about__content {
+        flex-direction: column;
+        row-gap: 35px;
+    }
+    .prices__content {
+        display: none;
+    }
+    .card {
+        display: block;
+    }
+    .footer__logo {
+        display: none;
+    }
+    .footer__content {
+        flex-wrap: wrap;
+    }
+    
+
+}
+@media (max-width: 710px) {
+    .footer__item:nth-of-type(3) {
+        justify-content: flex-start;
+    }
+    .webcourse__link {
+        font-size: 4vw;
+    }
+    .webcourse__content-text {
+        font-size: 39px;
+    }
+    .webcourse__content-text2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 630px) {
+    .services__card {
+        flex-direction: column;
+    }
+    .curriculum__modul {
+        height: 7.5vw;
+    }
+    .rezyume__users {
+        flex-direction: column;
+    }
+    .rezyume__user img {
+        width: 20vw;
+    }
+    .rezyume__user-name {
+        font-size: 6vw;
+    }
+    .rezyume__user-direc {
+        font-size: 5vw;
+        color: var(--text-2);
+    }
+    .rezyume__user-salary {
+        font-size: 6vw;
+    }
+    
+}
+@media (max-width: 520px) {
+    .curriculum__modul {
+        height: 9vw;
+    }
+    .curriculum__modul-txt {
+        font-size: 5vw;
+    }
+    .curriculum__modul-link {
+        font-size: 3.5vw;
+    }
+}
+@media (max-width: 576px) {
+    .header__title {
+        font-size: 7vw;
+    }
+    .header__card-title {
+        font-size: 31px;
+    }
+    .header__card-txt {
+        font-size: 19px;
+        line-height: 28px;
+    }
+    .result__desc-title {
+        font-size: 33px;
+        line-height: 43px;
+        padding-bottom: 15px;
+    }
+    .header__txt {
+        font-size: 18px;
+    }
+    .header__image img {
+        width: 65vw;
+    }
+    .wrapper__image img {
+        width: 65vw;
+    }
+    .wrapper__symvol {
+        position: absolute;
+        top: 127px;
+        left: 17px;
+        display: flex;
+        column-gap: 19px;
+    }
+    .box__card {
+        column-gap: 32px;
+        max-width: 460px;
+    }
+    .box__card-title {
+        font-size: 28px;
+    }
+    .box__card-subtitle {
+        font-size: 17px;
+        line-height: 27px;
+    }
+    .result__desc-bottom {
+        column-gap: 43px;
+    }
+    .result__desc-num {
+        font-size: 40px;
+    }
+    .certificate__text {
+        font-size: 30px;
+        line-height: 42px;
+    }
+}
+@media (max-width: 476px) {
+    .box__card {
+        background-color: #F2F7FF;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+    }
+    .box__card img {
+        width: 40vw;
+    }
+    .box__card-subtitle {
+        color: var(--blue);
+    }
+    .salary__btns {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 10px;
+    }
+    .result__desc-title {
+        font-size: 30px;
+        line-height: 36px;
+    }
+    .future__title {
+        font-size: 28px;
+    }
+    .video__btns {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+    .footer__list-right {
+        display: flex;
+        column-gap: 20px;
+        flex-direction: column;
+        row-gap: 10px;
+    }
+}
+@media (max-width: 415px) {
+    .thoughts__card {
+        max-width: 397px;
+        padding: 20px;
+    }
+    .thoughts__name {
+        font-size: 22px;
+    }
+    .thoughts__card-txt {
+        font-size: 18px;
+    }
+}
+@media (max-width: 375px) {
+    .header__reference p {
+        font-size: 28px;
+    }
+    .result__desc-title {
+        font-size: 26px;
+    }
+    .result__desc-txt {
+        max-width: 353px;
+        text-align: center;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 0.05em;
+    }
+    .result__desc-btns {
+        display: flex;
+        column-gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 10px;
+    }
+    .result__desc-bottom {
+        column-gap: 20px;
+    }
+    .result__desc-num {
+        font-size: 33px;
+    }
+    .result__desc-bottom div > span {
+        font-size: 17px;
+    }
+    .box__card {
+        max-width: 100%;
+    }
+    .thoughts__card {
+        max-width: 395px;
+        padding: 22px;
+    }
+    .thoughts__name {
+        font-size: 20px;
+    }
+    .customers__arrows i,
+    .future__arrows i {
+        width: 40px;
+        height: 40px;
+    }
+    .future__title {
+        font-size: 23px;
+    }
+    .card__aside {
+        min-width: 300px;
+    }
+}
